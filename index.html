@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เกียรติบัตร SAR 2568 - โรงเรียนวีรวัฒน์โยธิน</title>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;700&family=Charm:wght@700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root {
+            --pastel-red: #ff9999;
+            --pastel-yellow: #fff9c4;
+            --gold: #d4af37;
+            --deep-red: #b22222;
+        }
+        @media print {
+            body { padding: 0; background: none; }
+            .certificate-container { box-shadow: none; border: none; }
+        }
+        body {
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            font-family: 'Sarabun', sans-serif;
+        }
+        .certificate-container {
+            width: 297mm;
+            height: 210mm;
+            background: white;
+            position: relative;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid var(--gold);
+            padding: 10px;
+            box-sizing: border-box;
+        }
+        /* Inner decorative border */
+        .border-inner {
+            width: 100%;
+            height: 100%;
+            border: 15px solid transparent;
+            border-image: linear-gradient(45deg, var(--gold), var(--pastel-yellow), var(--gold)) 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .bg-pattern {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            z-index: 1;
+            opacity: 0.05;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0l15 30-15 30-15-30z' fill='%23d4af37' fill-opacity='0.4' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+
+        .corner-graphic {
+            position: absolute;
+            width: 250px;
+            height: 250px;
+            z-index: 5;
+            opacity: 0.8;
+        }
+        .top-left { top: -20px; left: -20px; transform: rotate(0deg); }
+        .bottom-right { bottom: -20px; right: -20px; transform: rotate(180deg); }
+
+        .watermark {
+            position: absolute;
+            font-size: 200px;
+            font-weight: 900;
+            color: rgba(178, 34, 34, 0.03);
+            z-index: 0;
+            transform: rotate(-20deg);
+            pointer-events: none;
+        }
+
+        .content {
+            position: relative;
+            z-index: 10;
+            text-align: center;
+            width: 90%;
+        }
+
+        .school-logo {
+            width: 100px;
+            margin: 0 auto 10px;
+            filter: drop-shadow(0 4px 8px rgba(0,0,0,0.1));
+        }
+
+        .title-school {
+            font-size: 40px;
+            font-weight: 700;
+            color: var(--deep-red);
+            line-height: 1;
+            margin-bottom: 2px;
+        }
+
+        .title-sub {
+            font-size: 20px;
+            color: #555;
+            line-height: 1.2;
+            margin-bottom: 12px;
+        }
+
+        /* Blank space for name */
+        .name-placeholder {
+            min-width: 450px;
+            height: 55px;
+            margin: 8px 0;
+            display: inline-block;
+            position: relative;
+            border-bottom: 2px dotted var(--gold);
+        }
+
+        .medal-seal {
+            position: absolute;
+            bottom: 50px;
+            right: 60px;
+            width: 130px;
+            z-index: 20;
+        }
+
+        .signature-area {
+            margin-top: 22px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .main-description {
+            line-height: 1.25;
+            margin-top: 12px;
+        }
+
+        .id-placeholder {
+            display: inline-block;
+            width: 60px;
+            border-bottom: 1px dotted #999;
+            height: 14px;
+            vertical-align: middle;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="certificate-container">
+        <div class="border-inner">
+            <div class="bg-pattern"></div>
+            <div class="watermark">SAR 2568</div>
+
+            <!-- Thai Pattern Corners -->
+            <svg class="corner-graphic top-left" viewBox="0 0 100 100">
+                <path d="M0 0 L40 0 Q20 20 0 40 Z" fill="var(--gold)" opacity="0.4"/>
+                <path d="M0 0 L25 0 Q12 12 0 25 Z" fill="var(--deep-red)" opacity="0.6"/>
+            </svg>
+            <svg class="corner-graphic bottom-right" viewBox="0 0 100 100">
+                <path d="M0 0 L40 0 Q20 20 0 40 Z" fill="var(--gold)" opacity="0.4"/>
+                <path d="M0 0 L25 0 Q12 12 0 25 Z" fill="var(--deep-red)" opacity="0.6"/>
+            </svg>
+
+            <div class="content">
+                <img src="https://www.weerawat.ac.th/web/images/pic2561/logo%20wt.png" alt="Logo Weerawat" class="school-logo">
+                
+                <h1 class="title-school">โรงเรียนวีรวัฒน์โยธิน</h1>
+                <p class="title-sub font-bold text-gray-600">สำนักงานเขตพื้นที่การศึกษามัธยมศึกษาสุรินทร์</p>
+
+                <p class="text-xl text-gray-700 mb-1">ขอมอบเกียรติบัตรฉบับนี้ไว้เพื่อแสดงว่า</p>
+                
+                <!-- Blank Space for name -->
+                <div class="name-placeholder"></div>
+                
+                <div class="main-description text-xl text-gray-800">
+                    ได้รับผลการประเมินการจัดทำรายงานผลการปฏิบัติงาน<br>และการประเมินตนเองของครู (SAR) รายบุคคล <br>
+                    <span class="font-bold text-red-700">ประจำปีการศึกษา ๒๕๖๘</span>
+                </div>
+
+                <div class="mt-4 inline-block bg-white border-2 border-red-100 px-8 py-2 rounded-xl shadow-inner">
+                    <span class="text-2xl font-bold text-red-600">ผลการประเมินระดับ : ดีเยี่ยม</span>
+                </div>
+
+                <p class="text-lg mt-5 text-gray-600 italic">
+                    ให้ไว้ ณ วันที่ ๒๔ มีนาคม พุทธศักราช ๒๕๖๙
+                </p>
+
+                <div class="signature-area">
+                    <div class="h-14"></div> <!-- Space for Signature -->
+                    <div class="w-72 border-t-2 border-gray-400 mb-1"></div>
+                    <p class="text-xl font-bold">(นายเสกสันต์ สัมฤทธิ์)</p>
+                    <p class="text-md text-gray-700">ผู้อำนวยการโรงเรียนวีรวัฒน์โยธิน</p>
+                </div>
+            </div>
+
+            <!-- Seal Graphic -->
+            <div class="medal-seal">
+                <svg viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="45" fill="var(--gold)" opacity="0.15" stroke="var(--gold)" stroke-width="1"/>
+                    <circle cx="50" cy="50" r="38" fill="none" stroke="var(--gold)" stroke-width="2" stroke-dasharray="2 1"/>
+                    <text x="50" y="45" font-size="9" text-anchor="middle" fill="var(--deep-red)" font-weight="bold">QUALITY</text>
+                    <text x="50" y="60" font-size="11" text-anchor="middle" fill="var(--deep-red)" font-weight="bold">SAR 2568</text>
+                </svg>
+            </div>
+
+            <div class="absolute bottom-6 left-10 text-[10px] text-gray-400 uppercase tracking-widest">
+                เลขที่ ว.ธ.SAR/๒๕๖๙/<div class="id-placeholder"></div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
+
